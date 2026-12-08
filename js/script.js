@@ -7,7 +7,7 @@ import Tooltip from './modules/tooltip.js';
 import DropdownMenu from './modules/dropdown-menu.js';
 import MenuMobile from './modules/menu-mobile.js';
 import AnimaNumeros from './modules/anima-numeros.js';
-import initFuncionamento from './modules/funcionamento.js';
+import Funcionamento from './modules/funcionamento.js';
 import initFetchAnimais from './modules/fecth-animais.js';
 import fecthBitcoin from './modules/fetch-bitcoin.js';
 
@@ -40,5 +40,7 @@ dropDownMenu.init();
 const menuMobile = new MenuMobile('[data-menu="button"]', '[data-menu="list"]');
 menuMobile.init();
 
-initFuncionamento();
+const funcionamento = new Funcionamento('[data-semana]', 'aberto');
+funcionamento.init();
+
 initFetchAnimais();
