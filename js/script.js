@@ -10,6 +10,7 @@ import AnimaNumeros from './modules/anima-numeros.js';
 import Funcionamento from './modules/funcionamento.js';
 import initFetchAnimais from './modules/fecth-animais.js';
 import fecthBitcoin from './modules/fetch-bitcoin.js';
+import SlideNav from './modules/slide.js';
 
 const scrollSuave = new ScrollSuave('[data-menu="suave"] a[href^="#"]');
 scrollSuave.init();
@@ -44,3 +45,7 @@ const funcionamento = new Funcionamento('[data-semana]', 'aberto');
 funcionamento.init();
 
 initFetchAnimais();
+
+const slide = new SlideNav('.slide', '.slide-wrapper');
+slide.init();
+slide.addControl('.custom-controls');
