@@ -35,9 +35,10 @@ export default class ScrollSuave {
     
     return this;
   }
+}
 
-
-  /*const linksInternos = document.querySelectorAll('[data-menu="suave"] a[href^="#"]');
+/*export default function initScrollSuave() {
+  const linksInternos = document.querySelectorAll('[data-menu="suave"] a[href^="#"]');
 
   function scrollToSection(event) {
     event.preventDefault();
@@ -58,5 +59,5 @@ export default class ScrollSuave {
 
   linksInternos.forEach((link) => {
     link.addEventListener('click', scrollToSection);
-  });*/
-}
+  });
+}*/
