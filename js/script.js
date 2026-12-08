@@ -5,7 +5,7 @@ import TabNav from './modules/tabnav.js';
 import Modal from './modules/modal.js';
 import Tooltip from './modules/tooltip.js';
 import DropdownMenu from './modules/dropdown-menu.js';
-import initMenuMobile from './modules/menu-mobile.js';
+import MenuMobile from './modules/menu-mobile.js';
 import AnimaNumeros from './modules/anima-numeros.js';
 import initFuncionamento from './modules/funcionamento.js';
 import initFetchAnimais from './modules/fecth-animais.js';
@@ -37,7 +37,8 @@ animacaoScoll.init();
 const dropDownMenu = new DropdownMenu('[data-dropdown]');
 dropDownMenu.init();
 
+const menuMobile = new MenuMobile('[data-menu="button"]', '[data-menu="list"]');
+menuMobile.init();
 
-initMenuMobile();
 initFuncionamento();
 initFetchAnimais();
