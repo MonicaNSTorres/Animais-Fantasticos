@@ -1,5 +1,5 @@
 import ScrollSuave from './modules/scroll-suave.js';
-import initAnimacaoScroll from './modules/scroll-animacao.js';
+import AnimacaoScoll from './modules/scroll-animacao.js';
 import Accordion from './modules/accordion.js';
 import TabNav from './modules/tabnav.js';
 import Modal from './modules/modal.js';
@@ -31,7 +31,9 @@ animaNumeros.init();
 
 fecthBitcoin('https://www.blockchain.info/ticker', '.btc-preco');
 
-initAnimacaoScroll();
+const animacaoScoll = new AnimacaoScoll('[data-anime="scroll"]');
+animacaoScoll.init();
+
 initDropdownMenu();
 initMenuMobile();
 initFuncionamento();
