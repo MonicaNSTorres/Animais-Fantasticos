@@ -1,5 +1,5 @@
-export default function initFecthBitcoin(){
-    const apiBitcoin = fetch('https://www.blockchain.info/ticker');
+export default function fecthBitcoin(url, target){
+    const apiBitcoin = fetch(url);
 
     apiBitcoin.then((resolve)=>{
         resolve.json();
@@ -7,7 +7,7 @@ export default function initFecthBitcoin(){
     .then(json => {
         console.log(json.BRL.sell);
 
-        const btcPreco = document.querySelector('.btc-preco');
+        const btcPreco = document.querySelector(target);
         btcPreco.innerText = (1000 / json.BRL.sell).toFixed(4);
     })
     .catch(error => {

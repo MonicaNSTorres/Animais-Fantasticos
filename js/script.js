@@ -9,7 +9,7 @@ import initMenuMobile from './modules/menu-mobile.js';
 import AnimaNumeros from './modules/anima-numeros.js';
 import initFuncionamento from './modules/funcionamento.js';
 import initFetchAnimais from './modules/fecth-animais.js';
-import initFecthBitcoin from './modules/fetch-bitcoin.js';
+import fecthBitcoin from './modules/fetch-bitcoin.js';
 
 const scrollSuave = new ScrollSuave('[data-menu="suave"] a[href^="#"]');
 scrollSuave.init();
@@ -29,9 +29,10 @@ tooltip.init();
 const animaNumeros = new AnimaNumeros('[data-numero]');
 animaNumeros.init();
 
+fecthBitcoin('https://www.blockchain.info/ticker', '.btc-preco');
+
 initAnimacaoScroll();
 initDropdownMenu();
 initMenuMobile();
 initFuncionamento();
 initFetchAnimais();
-initFecthBitcoin();
