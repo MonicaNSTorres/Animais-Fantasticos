@@ -6,7 +6,7 @@ import Modal from './modules/modal.js';
 import Tooltip from './modules/tooltip.js';
 import initDropdownMenu from './modules/dropdown-menu.js';
 import initMenuMobile from './modules/menu-mobile.js';
-import initAnimaNumeros from './modules/anima-numeros.js';
+import AnimaNumeros from './modules/anima-numeros.js';
 import initFuncionamento from './modules/funcionamento.js';
 import initFetchAnimais from './modules/fecth-animais.js';
 import initFecthBitcoin from './modules/fetch-bitcoin.js';
@@ -26,10 +26,12 @@ modal.init();
 const tooltip = new Tooltip('[data-tooltip]');
 tooltip.init();
 
+const animaNumeros = new AnimaNumeros('[data-numero]');
+animaNumeros.init();
+
 initAnimacaoScroll();
 initDropdownMenu();
 initMenuMobile();
-initAnimaNumeros();
 initFuncionamento();
 initFetchAnimais();
 initFecthBitcoin();
