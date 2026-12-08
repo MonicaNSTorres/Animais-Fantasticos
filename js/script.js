@@ -11,6 +11,7 @@ import Funcionamento from './modules/funcionamento.js';
 import initFetchAnimais from './modules/fecth-animais.js';
 import fecthBitcoin from './modules/fetch-bitcoin.js';
 import SlideNav from './modules/slide.js';
+import DarkMode from './modules/dark-mode.js';
 
 const scrollSuave = new ScrollSuave('[data-menu="suave"] a[href^="#"]');
 scrollSuave.init();
@@ -49,3 +50,6 @@ initFetchAnimais();
 const slide = new SlideNav('.slide', '.slide-wrapper');
 slide.init();
 slide.addControl('.custom-controls');
+
+const darkMode = new DarkMode();
+darkMode.init('[data-mode="dark"]');
