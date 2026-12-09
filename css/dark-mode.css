@@ -1,0 +1,28 @@
+[data-mode="dark"] {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.dark body {
+  background: #18161f;
+  color: #f3efe6;
+}
+
+.dark .grid-section {
+  background: #18161f;
+}
+
+.dark .animais-lista::-webkit-scrollbar-thumb {
+  border-left: 4px solid #18161f;
+  border-right: 4px solid #18161f;
+}
+
+.dark .animais-lista::-webkit-scrollbar-track {
+  background: #18161f;
+}
+
+.dark .modal {
+  background: #221f2c;
+  color: #f3efe6;
+}

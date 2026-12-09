@@ -12,6 +12,7 @@ import initFetchAnimais from './modules/fecth-animais.js';
 import fecthBitcoin from './modules/fetch-bitcoin.js';
 import SlideNav from './modules/slide.js';
 import DarkMode from './modules/dark-mode.js';
+import fetchDogs from './modules/fetch-dogs.js';
 
 const scrollSuave = new ScrollSuave('[data-menu="suave"] a[href^="#"]');
 scrollSuave.init();
@@ -31,7 +32,7 @@ tooltip.init();
 const animaNumeros = new AnimaNumeros('[data-numero]');
 animaNumeros.init();
 
-fecthBitcoin('https://www.blockchain.info/ticker', '.btc-preco');
+fecthBitcoin('https://api.blockchain.com/v3/exchange/tickers/', '.btc-preco');
 
 const animacaoScoll = new AnimacaoScoll('[data-anime="scroll"]');
 animacaoScoll.init();
@@ -51,5 +52,9 @@ const slide = new SlideNav('.slide', '.slide-wrapper');
 slide.init();
 slide.addControl('.custom-controls');
 
-const darkMode = new DarkMode();
-darkMode.init('[data-mode="dark"]');
+const darkMode = new DarkMode('[data-mode="dark"]');
+darkMode.init();
+
+lucide.createIcons();
+
+fetchDogs('https://api.thedogapi.com/v1/breeds/', '.dog-api');

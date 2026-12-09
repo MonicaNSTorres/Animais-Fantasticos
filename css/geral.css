@@ -33,10 +33,12 @@ body {
 .menu ul {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   padding: 10px;
 }
 
-.menu li a {
+.menu li a,
+.menu li button {
   display: block;
   padding: 10px;
   margin-right: 10px;
@@ -47,6 +49,14 @@ body {
   text-transform: uppercase;
   font-size: 0.875rem;
   letter-spacing: .1em;
+  line-height: 1.5;
+}
+
+.menu .lucide {
+  width: 12px;
+  height: 12px;
+  stroke-width: 3;
+  stroke: #222;
 }
 
 .grid-section {
@@ -186,11 +196,6 @@ body {
   font-weight: bold;
 }
 
-.dark{
-  background-color: purple;
-  color: white;
-}
-
 @media (max-width: 700px) {
   .grid-container {
     grid-template-columns: 1fr;
@@ -317,4 +322,8 @@ body {
   padding: .2rem .5rem;
   font-weight: bold;
   border-radius: 2px;  
+}
+
+.dog-api {
+  font-weight: bold;
 }
