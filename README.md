@@ -10,12 +10,11 @@ A aplicação apresenta informações e curiosidades sobre chihuahuas,
 proporcionando uma experiência interativa, dinâmica e responsiva,
 sem a utilização de frameworks JavaScript.
 
-(./projeto.webm)
 
 ## Aprendizado
 
 Projeto desenvolvido com base no curso
-[JavaScript Completo ES6+](https://www.origamid.com/) da Origamid,
+[JavaScript Completo ES6+](https://www.origamid.com/curso/javascript-completo-es6/) da Origamid,
 com refatorações, personalizações e implementação de novas
 funcionalidades.
 
