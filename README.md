@@ -10,7 +10,7 @@ A aplicação apresenta informações e curiosidades sobre chihuahuas,
 proporcionando uma experiência interativa, dinâmica e responsiva,
 sem a utilização de frameworks JavaScript.
 
-https://github.com/MonicaNSTorres/Animais-Fantasticos/issues/2#issue-6897076863
+[https://github.com/MonicaNSTorres/Animais-Fantasticos/issues/2#issue-6897076863](https://github.com/user-attachments/assets/1e593415-9216-4172-bd75-4afadb13bb04)
 
 ## Aprendizado
 
